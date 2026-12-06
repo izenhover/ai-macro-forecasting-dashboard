@@ -18,7 +18,6 @@ An advanced, multi-asset financial dashboard built with **Python** and **Streaml
 ## ⚙️ Architecture Note
 This repository serves as the **public portfolio interface** for the project. The proprietary core strategy, deep learning weights, and specific feature engineering pipelines have been abstracted for intellectual property protection. A `mock_engine.py` is provided to demonstrate the UI functionality.
 
-video link:https://www.youtube.com/watch?v=qp-rAdzqiZA
 
 ## 📦 Installation & Run
 ```bash
