@@ -26,3 +26,5 @@ git clone https://github.com/izenhover/ai-macro-forecasting-dashboard.git
 cd ai-macro-forecasting-dashboard
 pip install -r requirements.txt
 python -m streamlit run dashboard.py
+
+video link:https://www.youtube.com/watch?v=Tkl_t0q5JYM
