@@ -2,6 +2,8 @@
 
 <img width="1440" height="900" alt="Screenshot (453)" src="https://github.com/user-attachments/assets/8a16b3cf-43e1-4290-8eb1-d95cfa4ad76d" />
 
+video link:https://www.youtube.com/watch?v=Tkl_t0q5JYM
+
 An advanced, multi-asset financial dashboard built with **Python** and **Streamlit**, designed to forecast macro market trends (USD/IRR, Gold, and Oil) across multiple timeframes.
 
 ## 🚀 Key Features
@@ -26,5 +28,3 @@ git clone https://github.com/izenhover/ai-macro-forecasting-dashboard.git
 cd ai-macro-forecasting-dashboard
 pip install -r requirements.txt
 python -m streamlit run dashboard.py
-
-video link:https://www.youtube.com/watch?v=Tkl_t0q5JYM
